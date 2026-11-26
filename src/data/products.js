@@ -30,7 +30,7 @@ export const STORE_INFO = {
   tagline: 'Handcrafted Luxury Sofas & Suites UK',
   description: 'Shop luxury British sofas at Faneelo.co.uk: designer corner suites, 2, 3, 4, 5, 6 seaters, modular bouclé and plush velvet sofas with fast UK delivery and Cash on Delivery.',
   phone: '', // Phone number temporarily removed - will be added later
-  whatsapp: '447473954773',
+  whatsapp: '447947572792',
   email: 'support@faneelo.co.uk',
   address: {
     city: 'Wolverhampton',

@@ -267,7 +267,7 @@ export default function CheckoutModal({ isOpen, onClose, items, onOrderSuccess }
                   <input
                     type="tel"
                     required
-                    placeholder="e.g. 07473 954773"
+                    placeholder="e.g. 07947 572792"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                     style={{
